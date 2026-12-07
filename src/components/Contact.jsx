@@ -24,22 +24,22 @@ const socialLinks = [
   {
     name: "Briefcase",
     icon: Briefcase,
-    url: "https://www.Briefcase.com/in/YOUR_USERNAME/",
+    url: "https://www.linkedin.com/in/mounika-bhanu-rakurthi-723b80333/",
   },
   {
     name: "Code2",
     icon: Code2,
-    url: "https://Code2.com/YOUR_USERNAME",
+    url: "https://github.com/rakurthimounikabhanu",
   },
   {
     name: "Camera ",
     icon: Camera ,
-    url: "https://www.Camera .com/YOUR_USERNAME/",
+    url: "https://www.instagram.com/buildwithbhanu?stkn=c2k1Nmg1M24zMzNq",
   },
   {
     name: "Video",
     icon: Video,
-    url: "https://www.Video.com/@buildwithbhanu_1m",
+    url: "https://youtube.com/@buildwithbhanu_1m?si=avykdbQ3S8bPemfG",
   },
 ];
 
@@ -176,7 +176,7 @@ function Contact() {
                       Email Me
                     </p>
                     <p className="text-white text-sm break-all">
-                      YOUR_EMAIL@gmail.com
+                      rakurthimounikabhanu@gmail.com
                     </p>
                   </div>
 
@@ -196,7 +196,7 @@ function Contact() {
                       Location
                     </p>
                     <p className="text-white text-sm">
-                      Visakhapatnam, India
+                      Amalapuram, India
                     </p>
                   </div>
                 </div>
